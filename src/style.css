@@ -79,6 +79,9 @@
   position: sticky;
   transition: top 0.5s ease-out;
 }
+.col-maker li::marker{
+  color: #1e9ffa;
+}
 /* First section: restore desktop (xl) absolute positioning for left/right panels */
 @media (min-width: 1280px) {
   #hero-section #hero-left-panel {
